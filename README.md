@@ -1,25 +1,29 @@
-## Know Where Is Your Skill
+# Know Where Is Your Skill
 
-Turn “a messy repo” into a ranked, evidence-backed shortlist of what’s actually worth turning into a Skill.
+An opinionated auditor that tells you what’s actually worth turning into a Skill (and what isn’t).
 
-### What it does
+- Scores extractability + flags disqualifiers
+- Ranks candidates with producer/contract/consumer evidence links
+- Outputs Top-1 decision + ready-to-paste skill-creator handoff
 
-- Audits extractability (scoring + disqualifiers), not just “idea brainstorming”
-- Outputs ranked candidates with producer/contract/consumer evidence links
-- Separates: best skill candidates vs better-as-CLI/library vs not recommended
-- Produces a “skill-creator handoff” bundle you can paste into a new SKILL.md
+Invoke with prompts like:
+- “Audit this repo for skill-ready workflows”
+- “What should we package for teammates to reuse?”
 
-### When to invoke
+Spec / instructions: [SKILL.md](./SKILL.md)
 
-- “Which parts of this repo should become a skill/agent?”
-- “What’s worth packaging for teammates to reuse?”
-- “Audit this workspace for skill-ready workflows”
+---
 
-### What you get (output)
+# 知道你的 Skill 在哪
 
-1) Executive Summary → 2) Audit Summary → 3) Ranked Options → 4) Top-1 Decision → 5) Skill-Creator Handoff  
-(Optional appendices only when needed: minimal map / workflows)
+一个更像“严格评审员”的 Skill 审计器：告诉你哪些能力值得沉淀成 Skill，哪些不值得。
 
-### Files
+- 可抽取性打分 + 否决项扫描（不是泛泛 brainstorm）
+- 候选项带三段证据链：Producer / Contract / Consumer
+- 输出 Top-1 决策 + 可直接交给 skill-creator 的材料包
 
-- Instructions/spec: [SKILL.md](./SKILL.md)
+适合这样提问：
+- “帮我审计这个仓库有哪些流程值得做成 skill/agent”
+- “哪些东西适合封装给同事复用？”
+
+详细规范/使用说明：见 [SKILL.md](./SKILL.md)
